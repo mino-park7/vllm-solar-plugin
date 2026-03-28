@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "vllm-solar-plugin"
+version = "0.1.0"
+description = "vLLM plugin for Solar Open 100B model (Upstage)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = [
+    "vllm>=0.12.0",
+    "pyjson5>=1.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/mino-park7/vllm-solar-plugin"
+Source = "https://github.com/mino-park7/vllm-solar-plugin"
+"Upstream fork" = "https://github.com/UpstageAI/vllm/tree/v0.12.0-solar-open"
+
+[project.entry-points."vllm.general_plugins"]
+solar_open = "vllm_solar_plugin:register"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vllm_solar_plugin*"]
