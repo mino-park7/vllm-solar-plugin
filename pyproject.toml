@@ -25,3 +25,6 @@ solar_open = "vllm_solar_plugin:register"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["vllm_solar_plugin*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
