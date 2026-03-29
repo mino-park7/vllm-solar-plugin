@@ -1,18 +1,22 @@
 # Python
 __pycache__/
-**/*.pyc
+*.py[cod]
 *.pyo
 *.pyd
-*.egg-info/
-dist/
-build/
 .eggs/
 
 # Tests
 tests/__pycache__/
+.pytest_cache/
+
+# Build
+*.egg-info/
+dist/
+build/
 
 # Virtual environments
 .venv/
+.venv*/
 venv/
 env/
 
